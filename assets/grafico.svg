@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect x="0" y="0" width="820" height="460" fill="#f3ead3"/>
+<rect x="0" y="0" width="820" height="54" fill="#1f4d3a"/>
+<text x="36" y="36" font-family="Georgia, serif" font-size="24" letter-spacing="2" fill="#f3ead3">ARA 371 — BILHETE Nº 371</text>
+<text x="560" y="36" font-family="Courier New, monospace" font-size="16" fill="#f3ead3">1ª CLASSE · BSC</text>
+<line x1="668" y1="54" x2="668" y2="460" stroke="#8a7a52" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="668" cy="76" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="668" cy="110" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="668" cy="144" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="668" cy="178" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="668" cy="212" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="668" cy="246" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="668" cy="280" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="668" cy="314" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="668" cy="348" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="668" cy="382" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="668" cy="416" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="668" cy="450" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<text x="744" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#33402e">CANHOTO</text>
+<text x="744" y="124" text-anchor="middle" font-family="Courier New, monospace" font-size="14" fill="#33402e">0110011</text>
+<text x="744" y="148" text-anchor="middle" font-family="Courier New, monospace" font-size="14" fill="#33402e">1011 ok</text>
+<rect x="692" y="176" width="3" height="72" fill="#22271f"/>
+<rect x="698" y="176" width="1" height="72" fill="#22271f"/>
+<rect x="702" y="176" width="3" height="72" fill="#22271f"/>
+<rect x="708" y="176" width="3" height="72" fill="#22271f"/>
+<rect x="714" y="176" width="1" height="72" fill="#22271f"/>
+<rect x="718" y="176" width="3" height="72" fill="#22271f"/>
+<rect x="724" y="176" width="1" height="72" fill="#22271f"/>
+<rect x="728" y="176" width="3" height="72" fill="#22271f"/>
+<rect x="734" y="176" width="3" height="72" fill="#22271f"/>
+<rect x="740" y="176" width="1" height="72" fill="#22271f"/>
+<rect x="744" y="176" width="3" height="72" fill="#22271f"/>
+<rect x="750" y="176" width="3" height="72" fill="#22271f"/>
+<rect x="756" y="176" width="1" height="72" fill="#22271f"/>
+<rect x="760" y="176" width="3" height="72" fill="#22271f"/>
+<rect x="766" y="176" width="3" height="72" fill="#22271f"/>
+<rect x="772" y="176" width="1" height="72" fill="#22271f"/>
+<rect x="776" y="176" width="1" height="72" fill="#22271f"/>
+<rect x="780" y="176" width="3" height="72" fill="#22271f"/>
+<rect x="786" y="176" width="1" height="72" fill="#22271f"/>
+<rect x="790" y="176" width="1" height="72" fill="#22271f"/>
+<rect x="794" y="176" width="1" height="72" fill="#22271f"/>
+<rect x="798" y="176" width="3" height="72" fill="#22271f"/>
+<rect x="804" y="176" width="1" height="72" fill="#22271f"/>
+<text x="744" y="272" text-anchor="middle" font-family="Courier New, monospace" font-size="13" fill="#33402e">101101011011</text>
+<g transform="translate(686 316) rotate(-8)"><rect x="0" y="0" width="116" height="40" fill="none" stroke="#a33327" stroke-width="3"/><text x="58" y="28" text-anchor="middle" font-family="Courier New, monospace" font-size="19" font-weight="bold" fill="#a33327">CORRIGIDO</text></g>
+<text x="36" y="92" font-family="Georgia, serif" font-size="23" fill="#26301f">Capacidade do canal binário simétrico</text>
+<text x="36" y="118" font-family="Georgia, serif" font-size="15" fill="#5c6650">C = 1 − H2(p), com as taxas do Hamming e do Golay</text>
+<line x1="90.0" y1="150.0" x2="90.0" y2="392.0" stroke="#ddd0ab" stroke-width="1"/>
+<text x="90.0" y="414" text-anchor="middle" font-family="Courier New, monospace" font-size="13" fill="#5c6650">0,0</text>
+<line x1="198.0" y1="150.0" x2="198.0" y2="392.0" stroke="#ddd0ab" stroke-width="1"/>
+<text x="198.0" y="414" text-anchor="middle" font-family="Courier New, monospace" font-size="13" fill="#5c6650">0,1</text>
+<line x1="306.0" y1="150.0" x2="306.0" y2="392.0" stroke="#ddd0ab" stroke-width="1"/>
+<text x="306.0" y="414" text-anchor="middle" font-family="Courier New, monospace" font-size="13" fill="#5c6650">0,2</text>
+<line x1="414.0" y1="150.0" x2="414.0" y2="392.0" stroke="#ddd0ab" stroke-width="1"/>
+<text x="414.0" y="414" text-anchor="middle" font-family="Courier New, monospace" font-size="13" fill="#5c6650">0,3</text>
+<line x1="522.0" y1="150.0" x2="522.0" y2="392.0" stroke="#ddd0ab" stroke-width="1"/>
+<text x="522.0" y="414" text-anchor="middle" font-family="Courier New, monospace" font-size="13" fill="#5c6650">0,4</text>
+<line x1="630.0" y1="150.0" x2="630.0" y2="392.0" stroke="#ddd0ab" stroke-width="1"/>
+<text x="630.0" y="414" text-anchor="middle" font-family="Courier New, monospace" font-size="13" fill="#5c6650">0,5</text>
+<line x1="90.0" y1="392.0" x2="630.0" y2="392.0" stroke="#ddd0ab" stroke-width="1"/>
+<text x="80" y="396.0" text-anchor="end" font-family="Courier New, monospace" font-size="13" fill="#5c6650">0,0</text>
+<line x1="90.0" y1="343.6" x2="630.0" y2="343.6" stroke="#ddd0ab" stroke-width="1"/>
+<text x="80" y="347.6" text-anchor="end" font-family="Courier New, monospace" font-size="13" fill="#5c6650">0,2</text>
+<line x1="90.0" y1="295.2" x2="630.0" y2="295.2" stroke="#ddd0ab" stroke-width="1"/>
+<text x="80" y="299.2" text-anchor="end" font-family="Courier New, monospace" font-size="13" fill="#5c6650">0,4</text>
+<line x1="90.0" y1="246.8" x2="630.0" y2="246.8" stroke="#ddd0ab" stroke-width="1"/>
+<text x="80" y="250.8" text-anchor="end" font-family="Courier New, monospace" font-size="13" fill="#5c6650">0,6</text>
+<line x1="90.0" y1="198.4" x2="630.0" y2="198.4" stroke="#ddd0ab" stroke-width="1"/>
+<text x="80" y="202.4" text-anchor="end" font-family="Courier New, monospace" font-size="13" fill="#5c6650">0,8</text>
+<line x1="90.0" y1="150.0" x2="630.0" y2="150.0" stroke="#ddd0ab" stroke-width="1"/>
+<text x="80" y="154.0" text-anchor="end" font-family="Courier New, monospace" font-size="13" fill="#5c6650">1,0</text>
+<line x1="90.0" y1="150.0" x2="90.0" y2="392.0" stroke="#26301f" stroke-width="2"/>
+<line x1="90.0" y1="392.0" x2="630.0" y2="392.0" stroke="#26301f" stroke-width="2"/>
+<text x="630" y="438" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#26301f">p (probabilidade de virar o bit)</text>
+<text x="36" y="146" font-family="Georgia, serif" font-size="15" fill="#26301f">C</text>
+<line x1="90.0" y1="253.7" x2="630.0" y2="253.7" stroke="#2456a6" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="624" y="247.7" text-anchor="end" font-family="Courier New, monospace" font-size="13" fill="#2456a6">Hamming 4/7</text>
+<line x1="90.0" y1="265.7" x2="630.0" y2="265.7" stroke="#a33327" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="624" y="259.7" text-anchor="end" font-family="Courier New, monospace" font-size="13" fill="#a33327">Golay 12/23</text>
+<polyline points="90.0,150.0 100.8,169.6 111.6,184.2 122.4,197.0 133.2,208.6 144.0,219.3 154.8,229.2 165.6,238.6 176.4,247.3 187.2,255.6 198.0,263.5 208.8,271.0 219.6,278.1 230.4,284.9 241.2,291.4 252.0,297.6 262.8,303.5 273.6,309.2 284.4,314.6 295.2,319.8 306.0,324.7 316.8,329.4 327.6,334.0 338.4,338.3 349.2,342.4 360.0,346.3 370.8,350.1 381.6,353.6 392.4,357.0 403.2,360.2 414.0,363.3 424.8,366.1 435.6,368.9 446.4,371.4 457.2,373.8 468.0,376.0 478.8,378.1 489.6,380.1 500.4,381.8 511.2,383.5 522.0,385.0 532.8,386.3 543.6,387.5 554.4,388.6 565.2,389.5 576.0,390.3 586.8,390.9 597.6,391.4 608.4,391.7 619.2,391.9 630.0,392.0" fill="none" stroke="#1f4d3a" stroke-width="3"/>
+<circle cx="100.8" cy="169.6" r="6" fill="#f3ead3" stroke="#a33327" stroke-width="3"/>
+<text x="112.8" y="159.6" font-family="Courier New, monospace" font-size="13" fill="#26301f">p=0,01 C=0,919</text>
+<circle cx="144.0" cy="219.3" r="6" fill="#f3ead3" stroke="#a33327" stroke-width="3"/>
+<text x="156.0" y="209.3" font-family="Courier New, monospace" font-size="13" fill="#26301f">p=0,05 C=0,714</text>
+<circle cx="208.8" cy="271.0" r="6" fill="#f3ead3" stroke="#a33327" stroke-width="3"/>
+<text x="220.8" y="261.0" font-family="Courier New, monospace" font-size="13" fill="#26301f">p=0,11 C=0,500</text>
+<text x="36" y="438" font-family="Courier New, monospace" font-size="13" fill="#5c6650">furo do condutor = ponto conferido</text>
+</svg>

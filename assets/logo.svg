@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300">
+<rect x="0" y="0" width="820" height="300" fill="#f3ead3"/>
+<rect x="0" y="0" width="820" height="54" fill="#1f4d3a"/>
+<text x="36" y="37" font-family="Georgia, serif" font-size="26" letter-spacing="3" fill="#f3ead3">ARA 371</text>
+<text x="470" y="37" font-family="Courier New, monospace" font-size="16" fill="#f3ead3">BILHETE Nº 371 · 1ª CLASSE</text>
+<line x1="648" y1="54" x2="648" y2="300" stroke="#8a7a52" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="648" cy="74" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="648" cy="108" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="648" cy="142" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="648" cy="176" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="648" cy="210" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="648" cy="244" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<circle cx="648" cy="278" r="5" fill="#e7dcc0" stroke="#8a7a52" stroke-width="1"/>
+<text x="36" y="96" font-family="Georgia, serif" font-size="21" fill="#26301f">teoria dos códigos corretores de erros em Haxe</text>
+<text x="36" y="138" font-family="Courier New, monospace" font-size="17" fill="#33402e">DE: 1011   PARA: 0110011   VIA: Hamming(7,4)</text>
+<text x="36" y="168" font-family="Courier New, monospace" font-size="17" fill="#33402e">RUÍDO: bit 5 virado · SÍNDROME 101 = 5</text>
+<text x="36" y="198" font-family="Courier New, monospace" font-size="17" fill="#33402e">GOLAY(23,12): corrige 3 erros · d = 7</text>
+<text x="36" y="252" font-family="Georgia, serif" font-size="22" font-style="italic" fill="#26301f">O erro, corrigido</text>
+<rect x="512" y="196" width="3" height="56" fill="#22271f"/>
+<rect x="518" y="196" width="1" height="56" fill="#22271f"/>
+<rect x="522" y="196" width="3" height="56" fill="#22271f"/>
+<rect x="528" y="196" width="3" height="56" fill="#22271f"/>
+<rect x="534" y="196" width="1" height="56" fill="#22271f"/>
+<rect x="538" y="196" width="3" height="56" fill="#22271f"/>
+<rect x="544" y="196" width="1" height="56" fill="#22271f"/>
+<rect x="548" y="196" width="3" height="56" fill="#22271f"/>
+<rect x="554" y="196" width="3" height="56" fill="#22271f"/>
+<rect x="560" y="196" width="1" height="56" fill="#22271f"/>
+<rect x="564" y="196" width="3" height="56" fill="#22271f"/>
+<rect x="570" y="196" width="3" height="56" fill="#22271f"/>
+<rect x="576" y="196" width="1" height="56" fill="#22271f"/>
+<rect x="580" y="196" width="3" height="56" fill="#22271f"/>
+<rect x="586" y="196" width="3" height="56" fill="#22271f"/>
+<rect x="592" y="196" width="1" height="56" fill="#22271f"/>
+<rect x="596" y="196" width="1" height="56" fill="#22271f"/>
+<rect x="600" y="196" width="3" height="56" fill="#22271f"/>
+<rect x="606" y="196" width="1" height="56" fill="#22271f"/>
+<rect x="610" y="196" width="1" height="56" fill="#22271f"/>
+<rect x="614" y="196" width="1" height="56" fill="#22271f"/>
+<rect x="618" y="196" width="3" height="56" fill="#22271f"/>
+<rect x="624" y="196" width="1" height="56" fill="#22271f"/>
+<text x="512" y="272" font-family="Courier New, monospace" font-size="13" fill="#5c6650">101101011011</text>
+<text x="734" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#33402e">CANHOTO</text>
+<text x="734" y="126" text-anchor="middle" font-family="Courier New, monospace" font-size="15" fill="#33402e">0110011</text>
+<text x="734" y="150" text-anchor="middle" font-family="Courier New, monospace" font-size="15" fill="#33402e">1011 ok</text>
+<g transform="translate(676 196) rotate(-8)">
+<rect x="0" y="0" width="116" height="40" fill="none" stroke="#a33327" stroke-width="3"/>
+<text x="58" y="28" text-anchor="middle" font-family="Courier New, monospace" font-size="19" font-weight="bold" fill="#a33327">CORRIGIDO</text>
+</g>
+</svg>
