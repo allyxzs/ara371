@@ -1,0 +1,100 @@
+#!/bin/sh
+# Lançador do ARA 371 — Teoria dos códigos corretores de erros em Haxe.
+# Acha o Haxe e o Neko em $HAXE/$NEKO, ~/haxe-ara371 (extração local
+# dos .debs do Ubuntu 24.04, sem instalar nada no sistema), num
+# haxe-ara371 ao lado da pasta do projeto (../../haxe-ara371) ou no
+# PATH. Compila para bytecode Neko na primeira execução
+# (build/main.n), registra onde achou o Neko (build/neko.path, para
+# a demo rodar igual mesmo com `env -i`) e roda com a VM Neko.
+# Sem pacotes externos: só a stdlib do Haxe.
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+cd "$DIR" || exit 1
+if [ -z "${PATH:-}" ]; then
+  PATH="/usr/local/bin:/usr/bin:/bin"
+  export PATH
+fi
+if [ -z "${HOME:-}" ]; then
+  HOME=$(getent passwd "$(id -u)" 2>/dev/null | cut -d: -f6)
+  export HOME
+fi
+# Raiz da extração local, se existir.
+LOCAL=""
+if [ -n "${HOME:-}" ] && [ -x "$HOME/haxe-ara371/usr/bin/haxe" ]; then
+  LOCAL="$HOME/haxe-ara371"
+elif [ -x "$DIR/../../haxe-ara371/usr/bin/haxe" ]; then
+  LOCAL=$(CDPATH= cd -- "$DIR/../../haxe-ara371" && pwd)
+fi
+HAXE_BIN=""
+NEKO_BIN=""
+if [ -n "${HAXE:-}" ] && [ -x "$HAXE" ]; then
+  HAXE_BIN="$HAXE"
+elif [ -n "$LOCAL" ]; then
+  HAXE_BIN="$LOCAL/usr/bin/haxe"
+elif command -v haxe >/dev/null 2>&1; then
+  HAXE_BIN="haxe"
+fi
+if [ -n "${NEKO:-}" ] && [ -x "$NEKO" ]; then
+  NEKO_BIN="$NEKO"
+elif [ -n "$LOCAL" ] && [ -x "$LOCAL/usr/bin/neko" ]; then
+  NEKO_BIN="$LOCAL/usr/bin/neko"
+elif command -v neko >/dev/null 2>&1; then
+  NEKO_BIN="neko"
+elif [ -f build/neko.path ]; then
+  # Sem HOME/PATH úteis (ex.: env -i): usa o Neko registrado no build.
+  REGISTRADO=$(cat build/neko.path)
+  if [ -x "$REGISTRADO" ]; then
+    NEKO_BIN="$REGISTRADO"
+    # .../usr/bin/neko → bibliotecas em .../usr/lib/x86_64-linux-gnu
+    LIBS="$(dirname -- "$REGISTRADO")/../lib/x86_64-linux-gnu"
+    if [ -d "$LIBS" ]; then
+      LOCAL=$(CDPATH= cd -- "$(dirname -- "$REGISTRADO")/../.." && pwd)
+    fi
+  fi
+fi
+# Extração local: as bibliotecas e a stdlib moram junto dos binários.
+if [ -n "$LOCAL" ] && [ -d "$LOCAL/usr/lib/x86_64-linux-gnu" ]; then
+  LD_LIBRARY_PATH="$LOCAL/usr/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+  export LD_LIBRARY_PATH
+  if [ -z "${HAXE_STD_PATH:-}" ] && [ -d "$LOCAL/usr/share/haxe/std" ]; then
+    HAXE_STD_PATH="$LOCAL/usr/share/haxe/std"
+    export HAXE_STD_PATH
+  fi
+  if [ -z "${NEKOPATH:-}" ] && [ -d "$LOCAL/usr/lib/x86_64-linux-gnu/neko" ]; then
+    NEKOPATH="$LOCAL/usr/lib/x86_64-linux-gnu/neko"
+    export NEKOPATH
+  fi
+fi
+precisa_compilar=0
+if [ ! -f build/main.n ]; then
+  precisa_compilar=1
+elif [ src/Main.hx -nt build/main.n ] || [ src/Codigos.hx -nt build/main.n ]; then
+  precisa_compilar=1
+fi
+if [ "$precisa_compilar" -eq 1 ]; then
+  if [ -z "$HAXE_BIN" ]; then
+    echo "Erro: Haxe não encontrado (procurei \$HAXE, ~/haxe-ara371 e PATH)." >&2
+    echo "Instale com: sudo apt install haxe neko" >&2
+    exit 1
+  fi
+  mkdir -p build
+  LOG=$(mktemp "${TMPDIR:-/tmp}/ara371-build.XXXXXX")
+  if ! "$HAXE_BIN" -cp src -main Main -neko build/main.n >"$LOG" 2>&1; then
+    cat "$LOG" >&2
+    rm -f "$LOG"
+    exit 1
+  fi
+  rm -f "$LOG"
+  # Registra o Neko usado, para execuções sem ambiente (env -i).
+  if [ -n "$NEKO_BIN" ]; then
+    case "$NEKO_BIN" in
+      /*) echo "$NEKO_BIN" > build/neko.path ;;
+      *) command -v "$NEKO_BIN" > build/neko.path 2>/dev/null || true ;;
+    esac
+  fi
+fi
+if [ -z "$NEKO_BIN" ]; then
+  echo "Erro: Neko não encontrado (procurei \$NEKO, ~/haxe-ara371 e PATH)." >&2
+  echo "Instale com: sudo apt install haxe neko" >&2
+  exit 1
+fi
+exec "$NEKO_BIN" build/main.n "$@"
