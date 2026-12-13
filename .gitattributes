@@ -1,0 +1,2 @@
+*.hx linguist-detectable=true linguist-language=Haxe
+assets/*.svg linguist-detectable=false
